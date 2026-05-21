@@ -1,0 +1,23 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb;MODE=MySQL;DATABASE_TO_LOWER=TRUE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.data.redis.RedisReactiveAutoConfiguration
+
+voicemap:
+  jwt:
+    secret: TestSecretKeyForUnitTestsOnly12345!!
+    expiration: 604800000
+  wx:
+    app-id: test-app-id
+    app-secret: test-app-secret
+  cos:
+    secret-id: test-cos-id
+    secret-key: test-cos-key
+    bucket-name: test-bucket
+    region: ap-guangzhou
+    base-url: https://test-bucket.cos.ap-guangzhou.myqcloud.com

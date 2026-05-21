@@ -1,0 +1,30 @@
+{
+  "name": "voicemap-mini",
+  "appid": "",
+  "description": "城市声音日记地图",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "postcss": true,
+      "minified": true
+    },
+    "usingComponents": true,
+    "optimization": {
+      "subPackages": true
+    },
+    "requiredPrivateInfos": ["getLocation"],
+    "permission": {
+      "scope.userLocation": {
+        "desc": "用于标记声音录制位置"
+      },
+      "scope.record": {
+        "desc": "用于录制声音日记"
+      }
+    }
+  }
+}

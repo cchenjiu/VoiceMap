@@ -1,0 +1,38 @@
+# Maven
+apache-maven-3.9.9/
+
+# Figma design (not source code)
+figmaFrontDemo/
+
+# Node
+voicemap-mini/node_modules/
+
+# Build outputs
+voicemap-server/target/
+voicemap-mini/dist/
+voicemap-mini/unpackage/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Sensitive config (contains real secrets)
+voicemap-server/src/main/resources/application-dev.yml
+
+# Test data scripts
+voicemap-server/src/test-data.sql
+
+# Uploaded files (local dev only)
+voicemap-server/uploads/
+
+# Private project config (contains personal paths)
+voicemap-mini/project.private.config.json
+
+# Dependencies lock file
+voicemap-mini/package-lock.json

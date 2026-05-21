@@ -1,0 +1,51 @@
+/* ===== 颜色系统 ===== */
+$color-primary: #3B82F6;
+$color-primary-dark: #2563EB;
+$color-secondary: #A855F7;
+$color-accent: #EC4899;
+
+/* 渐变 */
+$gradient-main: linear-gradient(135deg, #EFF6FF, #FAF5FF);
+$gradient-record: linear-gradient(135deg, #EF4444, #EC4899);
+$gradient-profile: linear-gradient(135deg, #A855F7, #EC4899);
+$gradient-nav-btn: linear-gradient(135deg, #EF4444, #EC4899);
+
+/* 情绪颜色 */
+$emotion-happy: #FFD700;
+$emotion-calm: #5DADE2;
+$emotion-sad: #7F8C8D;
+$emotion-energetic: #E74C3C;
+$emotion-nostalgic: #AF7AC5;
+
+/* 圆角 */
+$radius-sm: 12rpx;
+$radius-md: 16rpx;
+$radius-lg: 24rpx;
+$radius-xl: 32rpx;
+$radius-full: 9999rpx;
+
+/* 阴影 */
+$shadow-sm: 0 2rpx 8rpx rgba(0, 0, 0, 0.06);
+$shadow-md: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+$shadow-lg: 0 8rpx 32rpx rgba(0, 0, 0, 0.12);
+$shadow-xl: 0 16rpx 48rpx rgba(0, 0, 0, 0.16);
+
+/* 间距 */
+$spacing-xs: 8rpx;
+$spacing-sm: 16rpx;
+$spacing-md: 24rpx;
+$spacing-lg: 32rpx;
+$spacing-xl: 48rpx;
+$spacing-2xl: 64rpx;
+
+/* 字体大小 */
+$font-xs: 20rpx;
+$font-sm: 24rpx;
+$font-base: 28rpx;
+$font-lg: 32rpx;
+$font-xl: 36rpx;
+$font-2xl: 44rpx;
+$font-3xl: 56rpx;
+
+/* 安全区域 */
+$safe-area-bottom: env(safe-area-inset-bottom, 0px);
